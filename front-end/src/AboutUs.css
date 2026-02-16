@@ -1,0 +1,28 @@
+.AboutUs-content {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: left;
+}
+
+.AboutUs-photo {
+  display: block;
+  margin: 0 auto 20px auto;
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.AboutUs-paragraph {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.AboutUs-error {
+  color: red;
+  font-weight: bold;
+}
